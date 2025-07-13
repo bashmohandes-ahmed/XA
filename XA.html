@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>اقتباس اليوم</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <style>
+        body {
+            font-family: Tahoma, sans-serif;
+            background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);
+            min-height: 100vh;
+            margin: 0;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        .tourist-icons {
+            display: flex;
+            gap: 30px;
+            justify-content: center;
+            align-items: center;
+            margin-top: 40px;
+            margin-bottom: 30px;
+        }
+        .tourist-icons i, .tourist-icons img {
+            font-size: 2.3em;
+            color: #ff6a00;
+            background: #fff6f0;
+            border-radius: 50%;
+            padding: 18px;
+            box-shadow: 0 2px 8px rgba(255,106,0,0.10);
+            transition: transform 0.2s;
+        }
+        .tourist-icons i:hover, .tourist-icons img:hover {
+            transform: scale(1.17) rotate(-7deg);
+            background: #ffe0c2;
+        }
+        #quote {
+            font-size: 2em;
+            color: #333;
+            margin-bottom: 30px;
+            background: rgba(255,255,255,0.7);
+            padding: 30px 40px;
+            border-radius: 24px;
+            box-shadow: 0 6px 24px rgba(0,0,0,0.10);
+            transition: background 0.5s;
+            max-width: 80vw;
+        }
+        button {
+            font-size: 1.2em;
+            padding: 12px 30px;
+            border-radius: 20px;
+            border: none;
+            background: #ff6a00;
+            color: white;
+            cursor: pointer;
+            box-shadow: 0 2px 8px rgba(255,106,0,0.12);
+            transition: background 0.2s;
+        }
+        button:hover {
+            background: #d35400;
+        }
+    </style>
+</head>
+<body>
+    <div class="tourist-icons">
+        <!-- برج إيفل -->
+        <i class="fas fa-tower-observation" title="برج إيفل"></i>
+        <!-- أهرامات الجيزة (أيقونة جبل) -->
+        <i class="fas fa-mountain" title="أهرامات الجيزة"></i>
+        <!-- تمثال الحرية -->
+        <i class="fas fa-landmark" title="تمثال الحرية"></i>
+        <!-- برج بيزا المائل (استخدم أيقونة برج) -->
+        <i class="fas fa-building-columns" title="برج بيزا"></i>
+        <!-- سور الصين العظيم (استخدم أيقونة جدار أو قصر) -->
+        <i class="fas fa-fort-awesome" title="سور الصين العظيم"></i>
+        <!-- تاج محل (استخدم أيقونة مسجد) -->
+        <i class="fas fa-mosque" title="تاج محل"></i>
+    </div>
+
+    <div id="quote">جارٍ التحميل...</div>
+    <button onclick="fetchQuote()">اقتباس جديد</button>
+
+    <script>
+        async function fetchQuote() {
+            const res = await fetch('/api/quote');
+            const data = await res.json();
+            document.getElementById('quote').innerText = data.quote;
+        }
+        // Load first quote
+        fetchQuote();
+    </script>
+</body>
+</html>
