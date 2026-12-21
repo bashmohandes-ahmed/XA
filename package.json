@@ -1,0 +1,14 @@
+{
+  "name": "xa-quote-of-the-day",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "XA — اقتباس اليوم: bilingual, offline quote of the day with world landmarks.",
+  "scripts": {
+    "test": "node --test tests/quotes.test.mjs",
+    "validate": "node scripts/validate.mjs",
+    "check": "node --test tests/quotes.test.mjs && node scripts/validate.mjs",
+    "serve": "python3 -m http.server 8000"
+  },
+  "license": "MIT"
+}
