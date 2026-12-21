@@ -1,0 +1,12 @@
+{
+  "name": "XA — اقتباس اليوم",
+  "short_name": "XA",
+  "description": "Bilingual quote of the day with world landmarks. Works offline.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#ffecd2",
+  "theme_color": "#ff6a00",
+  "icons": [{ "src": "assets/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}
