@@ -183,9 +183,9 @@ async function shareQuote() {
 function downloadCard() {
   const canvas = $("cardCanvas"), ctx = canvas.getContext("2d");
   const grad = ctx.createLinearGradient(0, 0, 1200, 630);
-  grad.addColorStop(0, "#ffecd2"); grad.addColorStop(1, "#fcb69f");
+  grad.addColorStop(0, "#e8c48a"); grad.addColorStop(1, "#d98e4a");
   ctx.fillStyle = grad; ctx.fillRect(0, 0, 1200, 630);
-  ctx.fillStyle = "rgba(255,255,255,.82)";
+  ctx.fillStyle = "rgba(247,232,203,.92)";
   ctx.beginPath(); ctx.roundRect(90, 90, 1020, 450, 36); ctx.fill();
   ctx.fillStyle = "#ff6a00"; ctx.font = "800 44px Tahoma, sans-serif"; ctx.textAlign = "center";
   ctx.fillText("XA · اقتباس اليوم", 600, 175);

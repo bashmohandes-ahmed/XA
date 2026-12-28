@@ -1,7 +1,7 @@
 /* XA — اقتباس اليوم. Keeps the original peach/orange identity (#ff6a00),
    rebuilt as a responsive, themeable, RTL/LTR design system. */
 :root{
-  --bg:#fff7ef; --surface:rgba(255,255,255,.78); --card:#ffffff;
+  --bg:#ecd9b8; --surface:rgba(247,232,203,.88); --card:#f7e8cb;
   --text:#2b1a10; --muted:#7a5c48; --accent:#ff6a00; --accent-dark:#d35400;
   --accent-soft:#ffe0c2; --border:rgba(255,106,0,.22);
   --shadow:0 18px 50px rgba(211,84,0,.14); --radius:24px;
@@ -23,7 +23,7 @@ a{color:var(--accent-dark)} html[data-theme="dark"] a{color:var(--accent)}
 :focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:8px}
 
 /* Ambient gradient (successor to the original #ffecd2 → #fcb69f wash) */
-.aurora{position:fixed;inset:0;z-index:-1;overflow:hidden;background:linear-gradient(135deg,#ffecd2 0%,#fcb69f 100%)}
+.aurora{position:fixed;inset:0;z-index:-1;overflow:hidden;background:linear-gradient(135deg,#e8c48a 0%,#d98e4a 100%)}
 html[data-theme="dark"] .aurora{background:linear-gradient(135deg,#241109,#3a1a08 55%,#17100c)}
 .aurora span{position:absolute;border-radius:50%;filter:blur(70px);opacity:.55;animation:drift 18s ease-in-out infinite alternate}
 .aurora span:nth-child(1){width:44vw;height:44vw;background:#ffb37a;top:-14vw;inset-inline-start:-10vw}
@@ -60,7 +60,7 @@ html[data-theme="dark"] .text-btn{color:var(--accent)}
 .landmark{font:inherit;text-align:center;cursor:pointer;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:1.1rem .6rem;color:var(--text);transition:transform .18s,box-shadow .18s,background .18s}
 .landmark:hover{transform:translateY(-4px) rotate(-1deg);box-shadow:var(--shadow)}
 .landmark[aria-pressed="true"]{background:var(--accent-soft);border-color:var(--accent);box-shadow:var(--shadow)}
-.landmark .icon{display:grid;place-items:center;width:64px;height:64px;margin:0 auto .5rem;font-size:1.9rem;background:#fff6f0;border-radius:50%;box-shadow:0 2px 8px rgba(255,106,0,.16)}
+.landmark .icon{display:grid;place-items:center;width:64px;height:64px;margin:0 auto .5rem;font-size:1.9rem;background:#f2d8ae;border-radius:50%;box-shadow:0 2px 8px rgba(255,106,0,.16)}
 html[data-theme="dark"] .landmark .icon{background:#33200f}
 .landmark strong{display:block;line-height:1.4}.landmark small{color:var(--muted)}
 .landmark-info{margin-top:1rem;background:var(--surface);border:1px solid var(--border);border-inline-start:6px solid var(--accent);border-radius:var(--radius);padding:1.1rem 1.4rem;box-shadow:var(--shadow)}
@@ -103,6 +103,6 @@ html[data-theme="dark"] .mini-card .tag{color:var(--accent)}
 
 .footer{text-align:center;color:var(--muted);padding:2rem 1rem 3rem;border-top:1px solid var(--border)}
 .footer p{margin:.3rem 0}
-.toast{position:fixed;bottom:1.4rem;inset-inline-start:50%;transform:translateX(50%);background:var(--text);color:var(--bg);padding:.7rem 1.4rem;border-radius:999px;box-shadow:var(--shadow);z-index:60;font-weight:600}
+.toast{position:fixed;bottom:1.4rem;inset-inline-start:50%;transform:translateX(50%);background:#2b1a10;color:#f7e8d0;border:1px solid var(--border);padding:.7rem 1.4rem;border-radius:999px;box-shadow:var(--shadow);z-index:60;font-weight:600}
 html[dir="ltr"] .toast{transform:translateX(-50%)}
 @media (max-width:560px){.brand-text small{display:none}.quote-mark{font-size:3.6rem}.kbd-hint{display:none}}

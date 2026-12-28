@@ -9,7 +9,7 @@ const read = (p) => readFileSync(join(root, p), "utf8");
 const problems = [];
 
 for (const file of ["index.html", "404.html", "README.md", "LICENSE", "manifest.webmanifest",
-  "assets/css/styles.css", "assets/js/app.js", "assets/js/quotes.js", "assets/favicon.svg", ".nojekyll"]) {
+  "assets/css/styles.css", "assets/js/app.js", "assets/js/quotes.js", "assets/favicon.svg", ".nojekyll", ".github/workflows/ci.yml"]) {
   if (!existsSync(join(root, file))) problems.push(`missing file: ${file}`);
 }
 
@@ -29,6 +29,11 @@ if (!html.includes('lang="ar"') || !html.includes('dir="rtl"')) problems.push("i
 JSON.parse(read("manifest.webmanifest"));
 JSON.parse(read("package.json"));
 if (!quotes.includes("export const QUOTES")) problems.push("quotes.js must export QUOTES");
+// Palette rule: warm sand / charcoal-brown surfaces, never blue or white backgrounds.
+const css = read("assets/css/styles.css");
+if (/background[^;{}]*(#fff\b|#ffffff\b|\bwhite\b|\bblue\b|rgba\(255,255,255)/i.test(css) ||
+    /--(?:bg|surface|card):\s*(?:#fff\b|#ffffff\b|rgba\(255,255,255)/i.test(css))
+  problems.push("blue/white background found in styles.css");
 
 if (problems.length) {
   console.error("✗ validation failed:\n- " + problems.join("\n- "));
