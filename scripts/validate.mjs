@@ -9,7 +9,7 @@ const read = (p) => readFileSync(join(root, p), "utf8");
 const problems = [];
 
 for (const file of ["index.html", "404.html", "README.md", "LICENSE", "manifest.webmanifest",
-  "assets/css/styles.css", "assets/js/app.js", "assets/js/quotes.js", "assets/favicon.svg", ".nojekyll", ".github/workflows/ci.yml"]) {
+  "assets/css/styles.css", "assets/js/app.js", "assets/js/quotes.js", "assets/favicon.svg", ".nojekyll"]) {
   if (!existsSync(join(root, file))) problems.push(`missing file: ${file}`);
 }
 

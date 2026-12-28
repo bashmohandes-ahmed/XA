@@ -1,6 +1,5 @@
 # XA — اقتباس اليوم · Quote of the Day
 
-[![CI](https://github.com/bashmohandes-ahmed/XA/actions/workflows/ci.yml/badge.svg)](https://github.com/bashmohandes-ahmed/XA/actions/workflows/ci.yml)
 ![License: MIT](https://img.shields.io/badge/license-MIT-orange.svg)
 ![No dependencies](https://img.shields.io/badge/dependencies-0-brightgreen.svg)
 
@@ -58,7 +57,7 @@ Tests cover the quote data integrity, deterministic daily selection,
 filtering/search in both languages, and no-repeat random selection.
 `scripts/validate.mjs` checks that every referenced asset and DOM id
 exists and that the broken `/api` dependency never comes back.
-CI (`.github/workflows/ci.yml`) runs both on every push/PR.
+Run both before pushing; there is no CI workflow in the repo yet.
 
 ## 🗂 Structure
 
@@ -72,7 +71,6 @@ assets/js/app.js            UI wiring: state, favourites, share, PNG card
 assets/favicon.svg
 tests/quotes.test.mjs       node:test suite
 scripts/validate.mjs        static validation
-.github/workflows/ci.yml    CI: tests + validation
 ```
 
 ## 👤 Author
